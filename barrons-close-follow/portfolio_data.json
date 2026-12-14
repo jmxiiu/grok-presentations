@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10",
+ "asof": "2026-12-14",
  "positions_meta": [
   {
    "ticker": "VEOEY",
@@ -3099,151 +3099,439 @@
      "gain_pct": 2.13
     }
    }
+  },
+  {
+   "date": "2026-12-11",
+   "contrib": 1700000.0,
+   "total": 1690559.64,
+   "cash": 1660.76,
+   "positions": {
+    "VEOEY": {
+     "close": 19.33,
+     "day_chg": -0.11,
+     "day_chg_pct": -0.57,
+     "value": 107436.14,
+     "gain": 7447.72,
+     "gain_pct": 7.45
+    },
+    "EL": {
+     "close": 109.16,
+     "day_chg": 1.92,
+     "day_chg_pct": 1.79,
+     "value": 105230.24,
+     "gain": 5302.0,
+     "gain_pct": 5.31
+    },
+    "IBEX": {
+     "close": 62.11,
+     "day_chg": 1.97,
+     "day_chg_pct": 3.28,
+     "value": 135151.36,
+     "gain": 35185.92,
+     "gain_pct": 35.2
+    },
+    "EQX": {
+     "close": 9.5,
+     "day_chg": 0.05,
+     "day_chg_pct": 0.53,
+     "value": 93499.0,
+     "gain": -6495.72,
+     "gain_pct": -6.5
+    },
+    "UCTT": {
+     "close": 34.8,
+     "day_chg": 1.89,
+     "day_chg_pct": 5.74,
+     "value": 72836.4,
+     "gain": -27125.28,
+     "gain_pct": -27.14
+    },
+    "RMD": {
+     "close": 237.14,
+     "day_chg": 5.81,
+     "day_chg_pct": 2.51,
+     "value": 96515.98,
+     "gain": -3317.05,
+     "gain_pct": -3.32
+    },
+    "AA": {
+     "close": 35.73,
+     "day_chg": 0.77,
+     "day_chg_pct": 2.2,
+     "value": 92004.75,
+     "gain": -7982.5,
+     "gain_pct": -7.98
+    },
+    "OMAB": {
+     "close": 100.13,
+     "day_chg": 1.92,
+     "day_chg_pct": 1.95,
+     "value": 90117.0,
+     "gain": -9783.0,
+     "gain_pct": -9.79
+    },
+    "BNTX": {
+     "close": 88.19,
+     "day_chg": -1.1,
+     "day_chg_pct": -1.23,
+     "value": 101683.07,
+     "gain": 1717.97,
+     "gain_pct": 1.72
+    },
+    "TTWO": {
+     "close": 231.96,
+     "day_chg": 6.16,
+     "day_chg_pct": 2.73,
+     "value": 99742.8,
+     "gain": -86.0,
+     "gain_pct": -0.09
+    },
+    "TCMD": {
+     "close": 28.08,
+     "day_chg": 1.34,
+     "day_chg_pct": 5.01,
+     "value": 108697.68,
+     "gain": 8710.75,
+     "gain_pct": 8.71
+    },
+    "KO": {
+     "close": 94.18,
+     "day_chg": -1.0,
+     "day_chg_pct": -1.05,
+     "value": 97005.4,
+     "gain": -2904.6,
+     "gain_pct": -2.91
+    },
+    "GEV": {
+     "close": 684.93,
+     "day_chg": -6.83,
+     "day_chg_pct": -0.99,
+     "value": 92465.55,
+     "gain": -7095.6,
+     "gain_pct": -7.13
+    },
+    "MP": {
+     "close": 35.23,
+     "day_chg": -1.06,
+     "day_chg_pct": -2.92,
+     "value": 98080.32,
+     "gain": -1893.12,
+     "gain_pct": -1.89
+    },
+    "ABBV": {
+     "close": 290.78,
+     "day_chg": -2.26,
+     "day_chg_pct": -0.77,
+     "value": 95957.4,
+     "gain": -3748.8,
+     "gain_pct": -3.76
+    },
+    "HII": {
+     "close": 308.67,
+     "day_chg": -0.71,
+     "day_chg_pct": -0.23,
+     "value": 100935.09,
+     "gain": 1046.4,
+     "gain_pct": 1.05
+    },
+    "DIS": {
+     "close": 131.7,
+     "day_chg": -0.71,
+     "day_chg_pct": -0.54,
+     "value": 101540.7,
+     "gain": 1580.55,
+     "gain_pct": 1.58
+    }
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "contrib": 1700000.0,
+   "total": 1666298.19,
+   "cash": 1660.76,
+   "positions": {
+    "VEOEY": {
+     "close": 19.57,
+     "day_chg": 0.24,
+     "day_chg_pct": 1.24,
+     "value": 108770.06,
+     "gain": 8781.64,
+     "gain_pct": 8.78
+    },
+    "EL": {
+     "close": 108.53,
+     "day_chg": -0.63,
+     "day_chg_pct": -0.58,
+     "value": 104622.92,
+     "gain": 4694.68,
+     "gain_pct": 4.7
+    },
+    "IBEX": {
+     "close": 60.23,
+     "day_chg": -1.88,
+     "day_chg_pct": -3.03,
+     "value": 131060.48,
+     "gain": 31095.04,
+     "gain_pct": 31.11
+    },
+    "EQX": {
+     "close": 9.06,
+     "day_chg": -0.44,
+     "day_chg_pct": -4.63,
+     "value": 89168.52,
+     "gain": -10826.2,
+     "gain_pct": -10.83
+    },
+    "UCTT": {
+     "close": 34.6,
+     "day_chg": -0.2,
+     "day_chg_pct": -0.57,
+     "value": 72417.8,
+     "gain": -27543.88,
+     "gain_pct": -27.55
+    },
+    "RMD": {
+     "close": 239.58,
+     "day_chg": 2.44,
+     "day_chg_pct": 1.03,
+     "value": 97509.06,
+     "gain": -2323.97,
+     "gain_pct": -2.33
+    },
+    "AA": {
+     "close": 34.59,
+     "day_chg": -1.14,
+     "day_chg_pct": -3.19,
+     "value": 89069.25,
+     "gain": -10918.0,
+     "gain_pct": -10.92
+    },
+    "OMAB": {
+     "close": 98.51,
+     "day_chg": -1.62,
+     "day_chg_pct": -1.62,
+     "value": 88659.0,
+     "gain": -11241.0,
+     "gain_pct": -11.25
+    },
+    "BNTX": {
+     "close": 87.38,
+     "day_chg": -0.81,
+     "day_chg_pct": -0.92,
+     "value": 100749.14,
+     "gain": 784.04,
+     "gain_pct": 0.78
+    },
+    "TTWO": {
+     "close": 210.15,
+     "day_chg": -21.81,
+     "day_chg_pct": -9.4,
+     "value": 90364.5,
+     "gain": -9464.3,
+     "gain_pct": -9.48
+    },
+    "TCMD": {
+     "close": 28.37,
+     "day_chg": 0.29,
+     "day_chg_pct": 1.03,
+     "value": 109820.27,
+     "gain": 9833.34,
+     "gain_pct": 9.83
+    },
+    "KO": {
+     "close": 93.43,
+     "day_chg": -0.75,
+     "day_chg_pct": -0.8,
+     "value": 96232.9,
+     "gain": -3677.1,
+     "gain_pct": -3.68
+    },
+    "GEV": {
+     "close": 703.58,
+     "day_chg": 18.65,
+     "day_chg_pct": 2.72,
+     "value": 94983.3,
+     "gain": -4577.85,
+     "gain_pct": -4.6
+    },
+    "MP": {
+     "close": 34.0,
+     "day_chg": -1.23,
+     "day_chg_pct": -3.49,
+     "value": 94656.0,
+     "gain": -5317.44,
+     "gain_pct": -5.32
+    },
+    "ABBV": {
+     "close": 286.58,
+     "day_chg": -4.2,
+     "day_chg_pct": -1.44,
+     "value": 94571.4,
+     "gain": -5134.8,
+     "gain_pct": -5.15
+    },
+    "HII": {
+     "close": 305.96,
+     "day_chg": -2.71,
+     "day_chg_pct": -0.88,
+     "value": 100048.92,
+     "gain": 160.23,
+     "gain_pct": 0.16
+    },
+    "DIS": {
+     "close": 132.21,
+     "day_chg": 0.51,
+     "day_chg_pct": 0.39,
+     "value": 101933.91,
+     "gain": 1973.76,
+     "gain_pct": 1.97
+    }
+   }
   }
  ],
  "cash_total": 1660.76,
  "latest": {
-  "total": 1674370.96,
+  "total": 1666298.19,
   "contrib": 1700000.0,
-  "gain": -25629.04,
-  "gain_pct": -1.51,
+  "gain": -33701.81,
+  "gain_pct": -1.98,
   "cash": 1660.76,
   "positions": {
    "VEOEY": {
-    "close": 19.44,
-    "day_chg": -0.42,
-    "day_chg_pct": -2.11,
-    "value": 108047.52,
-    "gain": 8059.1,
-    "gain_pct": 8.06
+    "close": 19.57,
+    "day_chg": 0.24,
+    "day_chg_pct": 1.24,
+    "value": 108770.06,
+    "gain": 8781.64,
+    "gain_pct": 8.78
    },
    "EL": {
-    "close": 107.24,
-    "day_chg": -5.18,
-    "day_chg_pct": -4.61,
-    "value": 103379.36,
-    "gain": 3451.12,
-    "gain_pct": 3.45
+    "close": 108.53,
+    "day_chg": -0.63,
+    "day_chg_pct": -0.58,
+    "value": 104622.92,
+    "gain": 4694.68,
+    "gain_pct": 4.7
    },
    "IBEX": {
-    "close": 60.14,
-    "day_chg": -0.82,
-    "day_chg_pct": -1.35,
-    "value": 130864.64,
-    "gain": 30899.2,
-    "gain_pct": 30.91
+    "close": 60.23,
+    "day_chg": -1.88,
+    "day_chg_pct": -3.03,
+    "value": 131060.48,
+    "gain": 31095.04,
+    "gain_pct": 31.11
    },
    "EQX": {
-    "close": 9.45,
-    "day_chg": -0.79,
-    "day_chg_pct": -7.71,
-    "value": 93006.9,
-    "gain": -6987.82,
-    "gain_pct": -6.99
+    "close": 9.06,
+    "day_chg": -0.44,
+    "day_chg_pct": -4.63,
+    "value": 89168.52,
+    "gain": -10826.2,
+    "gain_pct": -10.83
    },
    "UCTT": {
-    "close": 32.91,
-    "day_chg": -2.73,
-    "day_chg_pct": -7.66,
-    "value": 68880.63,
-    "gain": -31081.05,
-    "gain_pct": -31.09
+    "close": 34.6,
+    "day_chg": -0.2,
+    "day_chg_pct": -0.57,
+    "value": 72417.8,
+    "gain": -27543.88,
+    "gain_pct": -27.55
    },
    "RMD": {
-    "close": 231.33,
-    "day_chg": -6.84,
-    "day_chg_pct": -2.87,
-    "value": 94151.31,
-    "gain": -5681.72,
-    "gain_pct": -5.69
+    "close": 239.58,
+    "day_chg": 2.44,
+    "day_chg_pct": 1.03,
+    "value": 97509.06,
+    "gain": -2323.97,
+    "gain_pct": -2.33
    },
    "AA": {
-    "close": 34.96,
-    "day_chg": -1.53,
-    "day_chg_pct": -4.19,
-    "value": 90022.0,
-    "gain": -9965.25,
-    "gain_pct": -9.97
+    "close": 34.59,
+    "day_chg": -1.14,
+    "day_chg_pct": -3.19,
+    "value": 89069.25,
+    "gain": -10918.0,
+    "gain_pct": -10.92
    },
    "OMAB": {
-    "close": 98.21,
-    "day_chg": -5.5,
-    "day_chg_pct": -5.3,
-    "value": 88389.0,
-    "gain": -11511.0,
-    "gain_pct": -11.52
+    "close": 98.51,
+    "day_chg": -1.62,
+    "day_chg_pct": -1.62,
+    "value": 88659.0,
+    "gain": -11241.0,
+    "gain_pct": -11.25
    },
    "BNTX": {
-    "close": 89.29,
-    "day_chg": -2.65,
-    "day_chg_pct": -2.88,
-    "value": 102951.37,
-    "gain": 2986.27,
-    "gain_pct": 2.99
+    "close": 87.38,
+    "day_chg": -0.81,
+    "day_chg_pct": -0.92,
+    "value": 100749.14,
+    "gain": 784.04,
+    "gain_pct": 0.78
    },
    "TTWO": {
-    "close": 225.8,
-    "day_chg": -14.71,
-    "day_chg_pct": -6.12,
-    "value": 97094.0,
-    "gain": -2734.8,
-    "gain_pct": -2.74
+    "close": 210.15,
+    "day_chg": -21.81,
+    "day_chg_pct": -9.4,
+    "value": 90364.5,
+    "gain": -9464.3,
+    "gain_pct": -9.48
    },
    "TCMD": {
-    "close": 26.74,
-    "day_chg": -0.71,
-    "day_chg_pct": -2.59,
-    "value": 103510.54,
-    "gain": 3523.61,
-    "gain_pct": 3.52
+    "close": 28.37,
+    "day_chg": 0.29,
+    "day_chg_pct": 1.03,
+    "value": 109820.27,
+    "gain": 9833.34,
+    "gain_pct": 9.83
    },
    "KO": {
-    "close": 95.18,
-    "day_chg": -0.9,
-    "day_chg_pct": -0.94,
-    "value": 98035.4,
-    "gain": -1874.6,
-    "gain_pct": -1.88
+    "close": 93.43,
+    "day_chg": -0.75,
+    "day_chg_pct": -0.8,
+    "value": 96232.9,
+    "gain": -3677.1,
+    "gain_pct": -3.68
    },
    "GEV": {
-    "close": 691.76,
-    "day_chg": -49.73,
-    "day_chg_pct": -6.71,
-    "value": 93387.6,
-    "gain": -6173.55,
-    "gain_pct": -6.2
+    "close": 703.58,
+    "day_chg": 18.65,
+    "day_chg_pct": 2.72,
+    "value": 94983.3,
+    "gain": -4577.85,
+    "gain_pct": -4.6
    },
    "MP": {
-    "close": 36.29,
-    "day_chg": -2.44,
-    "day_chg_pct": -6.3,
-    "value": 101031.36,
-    "gain": 1057.92,
-    "gain_pct": 1.06
+    "close": 34.0,
+    "day_chg": -1.23,
+    "day_chg_pct": -3.49,
+    "value": 94656.0,
+    "gain": -5317.44,
+    "gain_pct": -5.32
    },
    "ABBV": {
-    "close": 293.04,
-    "day_chg": 1.5,
-    "day_chg_pct": 0.51,
-    "value": 96703.2,
-    "gain": -3003.0,
-    "gain_pct": -3.01
+    "close": 286.58,
+    "day_chg": -4.2,
+    "day_chg_pct": -1.44,
+    "value": 94571.4,
+    "gain": -5134.8,
+    "gain_pct": -5.15
    },
    "HII": {
-    "close": 309.38,
-    "day_chg": 1.4,
-    "day_chg_pct": 0.45,
-    "value": 101167.26,
-    "gain": 1278.57,
-    "gain_pct": 1.28
+    "close": 305.96,
+    "day_chg": -2.71,
+    "day_chg_pct": -0.88,
+    "value": 100048.92,
+    "gain": 160.23,
+    "gain_pct": 0.16
    },
    "DIS": {
-    "close": 132.41,
-    "day_chg": -0.76,
-    "day_chg_pct": -0.57,
-    "value": 102088.11,
-    "gain": 2127.96,
-    "gain_pct": 2.13
+    "close": 132.21,
+    "day_chg": 0.51,
+    "day_chg_pct": 0.39,
+    "value": 101933.91,
+    "gain": 1973.76,
+    "gain_pct": 1.97
    }
   }
  },
@@ -3251,25 +3539,25 @@
   "target_high": 29,
   "target_mid": 21,
   "support": 17,
-  "close": 19.44
+  "close": 19.57
  },
  "news": {
-  "VEOEY": "Fell 2.11% to $19.44. $9.56 (33.0%) below Barron's $29 target, $1.56 (7.4%) below the $21 technical target, $2.44 (14.4%) above $17 support.",
-  "EL": "Fell 4.61% to $107.24; no company-specific news found.",
-  "IBEX": "Fell 1.35% to $60.14; no company-specific news found.",
-  "EQX": "Fell 7.71% to $9.45; no company-specific news found.",
-  "UCTT": "Fell 7.66% to $32.91; no company-specific news found.",
-  "RMD": "Fell 2.87% to $231.33; no company-specific news found.",
-  "AA": "Fell 4.19% to $34.96; no company-specific news found.",
-  "OMAB": "Fell 5.30% to $98.21; no company-specific news found.",
-  "BNTX": "Fell 2.88% to $89.29; no company-specific news found.",
-  "TTWO": "Fell 6.1% to $225.80 in the broad market sell-off; no company-specific news found.",
-  "TCMD": "Fell 2.59% to $26.74; no company-specific news found.",
-  "KO": "Fell 0.94% to $95.18; no company-specific news found.",
-  "GEV": "Fell 6.8% to $691.76 amid a broad AI/power-infrastructure sell-off (Dow -3%, S&P -2.9%, Nasdaq -3.0%).",
-  "MP": "Fell 6.30% to $36.29; no company-specific news found.",
-  "ABBV": "Rose 0.51% to $293.04; no company-specific news found.",
-  "HII": "Rose 0.45% to $309.38; no company-specific news found.",
-  "DIS": "Fell 0.57% to $132.41; no company-specific news found."
+  "VEOEY": "Rose 1.24% to $19.57. $9.43 (32.5%) below Barron's $29 target, $1.43 (6.8%) below the $21 technical target, $2.57 (15.1%) above $17 support.",
+  "EL": "Fell 0.58% to $108.53; no company-specific news found.",
+  "IBEX": "Fell 3.03% to $60.23; no company-specific news found.",
+  "EQX": "Fell 4.63% to $9.06; no company-specific news found.",
+  "UCTT": "Fell 0.57% to $34.60; no company-specific news found.",
+  "RMD": "Rose 1.03% to $239.58; Citigroup upgraded ResMed to Buy from Neutral and raised its price target to $280 from $270.",
+  "AA": "Fell 3.19% to $34.59; Wells Fargo downgraded Alcoa to Equal Weight from Overweight and cut its price target to $38 from $58, citing a more cautious aluminum outlook.",
+  "OMAB": "Fell 1.62% to $98.51; no company-specific news found.",
+  "BNTX": "Fell 0.92% to $87.38; no company-specific news found.",
+  "TTWO": "Fell 9.40% to $210.15; coverage tied the drop to an unconfirmed report that GTA VI's online multiplayer may not arrive until summer 2027 or later.",
+  "TCMD": "Rose 1.03% to $28.37; no company-specific news found.",
+  "KO": "Fell 0.80% to $93.43; no company-specific news found.",
+  "GEV": "Rose 2.72% to $703.58; Citigroup upgraded GE Vernova to Buy from Neutral while trimming its price target to $988 from $1,000.",
+  "MP": "Fell 3.49% to $34.00; no company-specific news found.",
+  "ABBV": "Fell 1.44% to $286.58; AbbVie said Rinvoq (upadacitinib) met the primary endpoint at Week 16 in a Phase 3 hidradenitis suppurativa study, and BofA raised its price target to $328 from $319.",
+  "HII": "Fell 0.88% to $305.96; no company-specific news found.",
+  "DIS": "Rose 0.39% to $132.21; Jefferies raised its Disney price target to $155 from $140 and kept a Buy rating."
  }
 }

@@ -2,10 +2,10 @@
 
 Jim's mock Barron's Investor Circle close-follow book.
 
-- **As of:** 2026-12-18 (America/Los_Angeles)
+- **As of:** 2026-12-21 (America/Los_Angeles)
 - **Contributed:** $1,700,000
-- **Total value:** $1,703,544.38
-- **Gain/loss:** +$3,544.38 (+0.21%)
+- **Total value:** $1,704,776.76
+- **Gain/loss:** +$4,776.76 (+0.28%)
 - **Positions:** VEOEY, EL, IBEX, EQX, UCTT, RMD, AA, OMAB, BNTX, TTWO, TCMD, KO, GEV, MP, ABBV, HII, DIS
 - **Cash leftovers:** $1,660.76
 
